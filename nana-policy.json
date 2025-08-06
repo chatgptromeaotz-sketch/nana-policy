@@ -1,0 +1,23 @@
+{
+  "store_info": {
+    "name": "Nana's Craft",
+    "location": "นิมมาน ซอย 9, เชียงใหม่ (ตรงข้ามชาตรามือ)",
+    "map_url": "https://g.co/kgs/PbnVmhC",
+    "opening_hours": "9:00-23:00"
+  },
+  "shipping_policy": {
+    "standard": {
+      "fee": 40,
+      "description": "เหมาๆ"
+    },
+    "cod": {
+      "base_fee": 30,
+      "per_additional_item": 10
+    },
+    "promotion": {
+      "type": "free_shipping",
+      "threshold_items": 3,
+      "description": "สั่ง 3 ตัวส่งฟรี"
+    }
+  }
+}
